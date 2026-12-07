@@ -47,7 +47,7 @@ export const projects: Project[] = [
         title: 'Android App Development',
         description: 'A personal portfolio showcasing the mobile application made on Android Studio.',
         tech: ['XML', 'JavaScript', 'Database'],
-        link: '/webdevelopment',
+        link: '/appdevelopment',
         image: '/images/appdesign.jpg',
     },
     {
@@ -70,6 +70,16 @@ export const projects: Project[] = [
         tech: ['Photoshop', 'Lightroom'],
         link: 'https://github.com/khimberly/task-manager',
         image: '/images/photoedit.jpg',
+    },
+];
+
+export const appProjects: Project[] = [
+    {
+        title: 'PawFriends',
+        description: 'A social media app for pets: share fun posts, interact with other pets, adopt a companion, and find veterinarians nearby.',
+        tech: ['React Native', 'Expo', 'TypeScript', 'SQLite'],
+        link: 'https://github.com/khimmyy/pawfriends',
+        image: '/images/pawfriends.png',
     },
 ];
 

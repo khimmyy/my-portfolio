@@ -12,6 +12,10 @@ Route::get('/webdevelopment', function () {
     return Inertia::render('web-development');
 })->name('projects.webdevelopment');
 
+Route::get('/appdevelopment', function () {
+    return Inertia::render('app-development');
+})->name('projects.appdevelopment');
+
 Route::post('/contact', [ContactController::class, 'store'])
     ->middleware('throttle:5,1')
     ->name('contact.store');
